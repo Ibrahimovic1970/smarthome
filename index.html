@@ -1,0 +1,82 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Smart Home Dashboard - Servo Door Lock</title>
+    <link rel="stylesheet" href="style.css" />
+</head>
+
+<body>
+    <div class="container">
+        <h1>🏠 Smart Home Dashboard</h1>
+
+        <!-- Lamp Grid -->
+        <div class="lamp-grid">
+            <div class="lamp-item" data-lamp="living">
+                <img src="img/led-off.png" alt="Lamp" class="lamp-img" id="lamp-living">
+                <h3>Living Room</h3>
+                <button class="btn btn-on">ON</button>
+                <button class="btn btn-off">OFF</button>
+            </div>
+
+            <div class="lamp-item" data-lamp="bedroom">
+                <img src="img/led-off.png" alt="Lamp" class="lamp-img" id="lamp-bedroom">
+                <h3>Bedroom</h3>
+                <button class="btn btn-on">ON</button>
+                <button class="btn btn-off">OFF</button>
+            </div>
+
+            <div class="lamp-item" data-lamp="kitchen">
+                <img src="img/led-off.png" alt="Lamp" class="lamp-img" id="lamp-kitchen">
+                <h3>Kitchen</h3>
+                <button class="btn btn-on">ON</button>
+                <button class="btn btn-off">OFF</button>
+            </div>
+
+            <div class="lamp-item" data-lamp="bathroom">
+                <img src="img/led-off.png" alt="Lamp" class="lamp-img" id="lamp-bathroom">
+                <h3>Bathroom</h3>
+                <button class="btn btn-on">ON</button>
+                <button class="btn btn-off">OFF</button>
+            </div>
+        </div>
+
+        <!-- Fan -->
+        <div class="device fan-device">
+            <img src="img/fan.png" alt="Fan" class="fan-img" id="fan-img">
+            <div class="device-info">
+                <h3>Fan</h3>
+                <p id="fan-status">💤 Off</p>
+                <button class="btn btn-fan-on">ON</button>
+                <button class="btn btn-fan-off">OFF</button>
+            </div>
+        </div>
+
+        <!-- Smart Door Lock (Servo) -->
+        <div class="device door-lock-device">
+            <i class="fas fa-door-closed device-icon" id="door-icon"></i>
+            <div class="device-info">
+                <h3>Smart Door Lock</h3>
+                <p id="door-status">🔒 Door Locked</p>
+                <button class="btn btn-lock">LOCK</button>
+                <button class="btn btn-unlock">UNLOCK</button>
+            </div>
+        </div>
+
+        <!-- Sensors -->
+        <div class="sensor-display">
+            <h3>🌡️ Environment</h3>
+            <p><strong>Temperature:</strong> <span id="temp">--</span>°C</p>
+            <p><strong>Humidity:</strong> <span id="humidity">--</span>%</p>
+        </div>
+    </div>
+
+    <!-- Libraries -->
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/mqtt/4.3.1/mqtt.min.js"></script>
+    <script src="https://kit.fontawesome.com/a076d05399.js" crossorigin="anonymous"></script>
+    <script src="script.js"></script>
+</body>
+
+</html>
